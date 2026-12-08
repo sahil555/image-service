@@ -20,12 +20,12 @@ Presigned URLs are used to avoid routing large image payloads through backend se
                 │     FastAPI      │
                 └────────┬─────────┘
                          │
-         ┌───────────────┴────────────────┐
-         │                                │
- ┌───────▼────────┐              ┌────────▼────────┐
- │       S3       │              │    DynamoDB     │
- │ Image Storage  │              │ Metadata Store  │
- └────────────────┘              └─────────────────┘
+                 ┌───────┴────────────────────────┐
+                 │                                │
+        ┌───────▼────────────┐              ┌────────▼────────┐
+        │ S3 Image Storage   │              │    DynamoDB     │
+        │                    │              │ Metadata Store  │
+        └────────────────────┘              └─────────────────┘
 
 # This service is an Instagram-style image platform where:
 
